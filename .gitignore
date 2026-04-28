@@ -1,0 +1,4 @@
+logs/
+automation/
+*.log
+.DS_Store

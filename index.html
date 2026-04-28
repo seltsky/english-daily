@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0B3556">
+<title>English Daily</title>
+<link rel="manifest" href="manifest.json">
+<link rel="apple-touch-icon" href="icon-192.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="title-row">
+      <h1>English Daily</h1>
+      <nav>
+        <a class="nav-btn" href="../">← 홈</a>
+      </nav>
+    </div>
+    <p class="subtitle">출퇴근 마음속 회화 30일 커리큘럼</p>
+  </header>
+
+  <main>
+    <section class="day-nav">
+      <button class="nav-arrow" id="prevDay">◀</button>
+      <select id="daySelect" class="day-select"></select>
+      <button class="nav-arrow" id="nextDay">▶</button>
+    </section>
+
+    <section class="day-card" id="dayCard"></section>
+
+    <section class="progress-section">
+      <h3>30일 진행률</h3>
+      <div class="day-grid" id="dayGrid"></div>
+    </section>
+
+    <footer>
+      <p class="note">매일 07:00 / 17:00 자동 미션 발송 (텔레그램 + 옵시디언)</p>
+      <p class="note">출근길 5~10분, 마음속 셰도잉 + 시나리오 시뮬레이션</p>
+    </footer>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
