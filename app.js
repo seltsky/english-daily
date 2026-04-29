@@ -37,8 +37,8 @@
     if (!day) return;
     const root = document.getElementById('dayCard');
 
-    const morningV = day.morning_video || {};
-    const eveningV = day.evening_video || {};
+    const morningP = day.morning_podcast || {};
+    const eveningP = day.evening_podcast || {};
 
     const phrasesHtml = (day.phrases || []).map(p => `
       <div class="phrase-item">
@@ -47,7 +47,17 @@
       </div>
     `).join('');
 
-    const isReview = day.theme && day.theme.includes('복습');
+    const podcastBlock = (pc, label) => `
+      <div class="video-block">
+        <div class="video-title">${escapeHtml(pc.title || '')}</div>
+        <div class="video-meta">${escapeHtml(pc.show || '')} · ${escapeHtml(pc.duration || '')}</div>
+        <div style="margin-top:10px;display:flex;gap:8px;flex-wrap:wrap">
+          <a href="${escapeHtml(pc.apple_search || '#')}" target="_blank" rel="noopener" style="background:rgba(255,255,255,0.18);padding:6px 12px;border-radius:6px;text-decoration:none;color:white;font-size:12px;font-weight:600">🎵 Apple Podcasts</a>
+          <a href="${escapeHtml(pc.spotify_search || '#')}" target="_blank" rel="noopener" style="background:rgba(255,255,255,0.18);padding:6px 12px;border-radius:6px;text-decoration:none;color:white;font-size:12px;font-weight:600">🟢 Spotify</a>
+        </div>
+        <div style="margin-top:8px;font-size:11px;opacity:0.8">검색어: <code style="background:rgba(0,0,0,0.2);padding:2px 6px;border-radius:4px">${escapeHtml(pc.search_query || '')}</code></div>
+      </div>
+    `;
 
     root.innerHTML = `
       <div class="day-card-head">
@@ -56,17 +66,11 @@
         <span class="day-theme">${escapeHtml(day.theme)}</span>
       </div>
 
-      <div class="section-title">🎬 아침 추천 영상</div>
-      <a class="video-block" href="${escapeHtml(morningV.url_hint || '#')}" target="_blank" rel="noopener">
-        <div class="video-title">${escapeHtml(morningV.title || '')}</div>
-        <div class="video-meta">${escapeHtml(morningV.channel || '')} · ${escapeHtml(morningV.duration || '')}</div>
-      </a>
+      <div class="section-title">🎧 아침 팟캐스트 (출근길)</div>
+      ${podcastBlock(morningP, 'morning')}
 
-      <div class="section-title">🎧 저녁 보조 영상</div>
-      <a class="video-block" href="${escapeHtml(eveningV.url_hint || '#')}" target="_blank" rel="noopener">
-        <div class="video-title">${escapeHtml(eveningV.title || '')}</div>
-        <div class="video-meta">${escapeHtml(eveningV.channel || '')} · ${escapeHtml(eveningV.duration || '')}</div>
-      </a>
+      <div class="section-title">🎧 저녁 팟캐스트 (퇴근길 복습)</div>
+      ${podcastBlock(eveningP, 'evening')}
 
       <div class="section-title">🗣 핵심 표현 ${(day.phrases || []).length}개</div>
       <div class="phrase-list">${phrasesHtml}</div>

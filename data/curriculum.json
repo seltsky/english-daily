@@ -25,14 +25,52 @@
         "duration": "5-7분"
       },
       "phrases": [
-        { "en": "Can I get a tall iced americano?", "ko": "톨 사이즈 아이스 아메리카노 주세요" },
-        { "en": "Could I have it for here, please?", "ko": "매장에서 마실게요" },
-        { "en": "To go, please", "ko": "테이크아웃이요" },
-        { "en": "No whipped cream, please", "ko": "휘핑크림 빼주세요" },
-        { "en": "Could you make it less sweet?", "ko": "덜 달게 해주세요" }
+        {
+          "en": "Can I get a tall iced americano?",
+          "ko": "톨 사이즈 아이스 아메리카노 주세요"
+        },
+        {
+          "en": "Could I have it for here, please?",
+          "ko": "매장에서 마실게요"
+        },
+        {
+          "en": "To go, please",
+          "ko": "테이크아웃이요"
+        },
+        {
+          "en": "No whipped cream, please",
+          "ko": "휘핑크림 빼주세요"
+        },
+        {
+          "en": "Could you make it less sweet?",
+          "ko": "덜 달게 해주세요"
+        }
       ],
       "scenario": "뉴욕 스타벅스 주문대 앞. 점원이 \"Hi, what can I get started for you?\" 묻는다. 위 5문장 자연스럽게 사용해서 주문해보자.",
-      "evening_review": "오늘 점심·저녁에 카페 가셨다면 그 상황을 영어로 머릿속에서 다시 시뮬레이션."
+      "evening_review": "오늘 점심·저녁에 카페 가셨다면 그 상황을 영어로 머릿속에서 다시 시뮬레이션.",
+      "morning_podcast": {
+        "title": "BBC 6 Minute English — Cafe Ordering",
+        "show": "BBC 6 Minute English",
+        "duration": "약 6분",
+        "search_query": "cafe coffee order english",
+        "apple_search": "https://podcasts.apple.com/search?term=cafe+coffee+order+english",
+        "spotify_search": "https://open.spotify.com/search/cafe%20coffee%20order%20english",
+        "rss": "https://podcasts.files.bbci.co.uk/p02pc9tn.rss",
+        "note": "BBC 6 Minute English 시리즈에서 주제 키워드로 검색해서 가장 가까운 에피소드 청취. 매주 화요일 새 에피소드 업데이트."
+      },
+      "evening_podcast": {
+        "title": "All Ears English / The English We Speak — Cafe Ordering",
+        "show": "All Ears English (미국) 또는 The English We Speak (BBC, 짧은 표현)",
+        "duration": "약 5~7분",
+        "search_query": "cafe coffee order english",
+        "apple_search": "https://podcasts.apple.com/search?term=All+Ears+English+cafe+coffee+order+english",
+        "spotify_search": "https://open.spotify.com/search/All%20Ears%20English%20cafe%20coffee%20order%20english",
+        "rss_alternatives": [
+          "https://feeds.megaphone.fm/allearsenglish",
+          "https://podcasts.files.bbci.co.uk/p02pc9zn.rss"
+        ],
+        "note": "퇴근 복습용. 같은 주제로 다른 표현·미국식·짧은 표현 학습."
+      }
     },
     {
       "day": 2,
@@ -53,14 +91,52 @@
         "duration": "5-8분"
       },
       "phrases": [
-        { "en": "Could we see the menu, please?", "ko": "메뉴 좀 볼 수 있을까요?" },
-        { "en": "What do you recommend?", "ko": "뭐가 맛있어요? / 추천 메뉴는?" },
-        { "en": "Does this contain peanuts?", "ko": "이건 땅콩이 들어있나요?" },
-        { "en": "Could we get the check, please?", "ko": "계산서 부탁드려요" },
-        { "en": "I'd like that medium-rare", "ko": "미디엄 레어로 해주세요" }
+        {
+          "en": "Could we see the menu, please?",
+          "ko": "메뉴 좀 볼 수 있을까요?"
+        },
+        {
+          "en": "What do you recommend?",
+          "ko": "뭐가 맛있어요? / 추천 메뉴는?"
+        },
+        {
+          "en": "Does this contain peanuts?",
+          "ko": "이건 땅콩이 들어있나요?"
+        },
+        {
+          "en": "Could we get the check, please?",
+          "ko": "계산서 부탁드려요"
+        },
+        {
+          "en": "I'd like that medium-rare",
+          "ko": "미디엄 레어로 해주세요"
+        }
       ],
       "scenario": "맨해튼 비스트로. 직원: \"Are you ready to order?\" 위 5문장으로 메뉴 묻고 주문하기.",
-      "evening_review": "어제 카페 표현 5개 + 오늘 식당 표현 5개 — 누적 10개 머릿속 흘려보내기."
+      "evening_review": "어제 카페 표현 5개 + 오늘 식당 표현 5개 — 누적 10개 머릿속 흘려보내기.",
+      "morning_podcast": {
+        "title": "BBC 6 Minute English — Restaurant",
+        "show": "BBC 6 Minute English",
+        "duration": "약 6분",
+        "search_query": "restaurant english conversation",
+        "apple_search": "https://podcasts.apple.com/search?term=restaurant+english+conversation",
+        "spotify_search": "https://open.spotify.com/search/restaurant%20english%20conversation",
+        "rss": "https://podcasts.files.bbci.co.uk/p02pc9tn.rss",
+        "note": "BBC 6 Minute English 시리즈에서 주제 키워드로 검색해서 가장 가까운 에피소드 청취. 매주 화요일 새 에피소드 업데이트."
+      },
+      "evening_podcast": {
+        "title": "All Ears English / The English We Speak — Restaurant",
+        "show": "All Ears English (미국) 또는 The English We Speak (BBC, 짧은 표현)",
+        "duration": "약 5~7분",
+        "search_query": "restaurant english conversation",
+        "apple_search": "https://podcasts.apple.com/search?term=All+Ears+English+restaurant+english+conversation",
+        "spotify_search": "https://open.spotify.com/search/All%20Ears%20English%20restaurant%20english%20conversation",
+        "rss_alternatives": [
+          "https://feeds.megaphone.fm/allearsenglish",
+          "https://podcasts.files.bbci.co.uk/p02pc9zn.rss"
+        ],
+        "note": "퇴근 복습용. 같은 주제로 다른 표현·미국식·짧은 표현 학습."
+      }
     },
     {
       "day": 3,
@@ -81,14 +157,52 @@
         "duration": "5분"
       },
       "phrases": [
-        { "en": "Hi, I'm Yongsang. Nice to meet you.", "ko": "안녕하세요, 김용상입니다. 만나서 반갑습니다." },
-        { "en": "I'm a radiologist working at a university hospital in Korea.", "ko": "한국 대학병원 영상의학과 의사입니다." },
-        { "en": "I specialize in interventional radiology.", "ko": "인터벤션 영상의학을 전공해요." },
-        { "en": "I'm currently doing PhD research on Y-90 dosimetry.", "ko": "현재 Y-90 dosimetry 박사 연구 중입니다." },
-        { "en": "How about you? What do you do?", "ko": "당신은요? 무슨 일 하세요?" }
+        {
+          "en": "Hi, I'm Yongsang. Nice to meet you.",
+          "ko": "안녕하세요, 김용상입니다. 만나서 반갑습니다."
+        },
+        {
+          "en": "I'm a radiologist working at a university hospital in Korea.",
+          "ko": "한국 대학병원 영상의학과 의사입니다."
+        },
+        {
+          "en": "I specialize in interventional radiology.",
+          "ko": "인터벤션 영상의학을 전공해요."
+        },
+        {
+          "en": "I'm currently doing PhD research on Y-90 dosimetry.",
+          "ko": "현재 Y-90 dosimetry 박사 연구 중입니다."
+        },
+        {
+          "en": "How about you? What do you do?",
+          "ko": "당신은요? 무슨 일 하세요?"
+        }
       ],
       "scenario": "국제 학회 첫 만남. 옆자리 외국 의사가 \"Where are you from?\" 묻는다. 위 5문장으로 자기소개 흘려보내기.",
-      "evening_review": "오늘 자기소개를 다음 학회에서 그대로 쓸 수 있게. 머릿속에서 3번 반복."
+      "evening_review": "오늘 자기소개를 다음 학회에서 그대로 쓸 수 있게. 머릿속에서 3번 반복.",
+      "morning_podcast": {
+        "title": "BBC 6 Minute English — Self Introduction",
+        "show": "BBC 6 Minute English",
+        "duration": "약 6분",
+        "search_query": "self introduction english small talk",
+        "apple_search": "https://podcasts.apple.com/search?term=self+introduction+english+small+talk",
+        "spotify_search": "https://open.spotify.com/search/self%20introduction%20english%20small%20talk",
+        "rss": "https://podcasts.files.bbci.co.uk/p02pc9tn.rss",
+        "note": "BBC 6 Minute English 시리즈에서 주제 키워드로 검색해서 가장 가까운 에피소드 청취. 매주 화요일 새 에피소드 업데이트."
+      },
+      "evening_podcast": {
+        "title": "All Ears English / The English We Speak — Self Introduction",
+        "show": "All Ears English (미국) 또는 The English We Speak (BBC, 짧은 표현)",
+        "duration": "약 5~7분",
+        "search_query": "self introduction english small talk",
+        "apple_search": "https://podcasts.apple.com/search?term=All+Ears+English+self+introduction+english+small+talk",
+        "spotify_search": "https://open.spotify.com/search/All%20Ears%20English%20self%20introduction%20english%20small%20talk",
+        "rss_alternatives": [
+          "https://feeds.megaphone.fm/allearsenglish",
+          "https://podcasts.files.bbci.co.uk/p02pc9zn.rss"
+        ],
+        "note": "퇴근 복습용. 같은 주제로 다른 표현·미국식·짧은 표현 학습."
+      }
     },
     {
       "day": 4,
@@ -109,14 +223,52 @@
         "duration": "4-6분"
       },
       "phrases": [
-        { "en": "Excuse me, could you help me?", "ko": "실례합니다, 도와주실 수 있나요?" },
-        { "en": "How do I get to the subway station?", "ko": "지하철역 어떻게 가요?" },
-        { "en": "Is it within walking distance?", "ko": "걸어갈 만한 거리인가요?" },
-        { "en": "Could you write it down for me?", "ko": "여기에 적어주실 수 있어요?" },
-        { "en": "Thanks for your help. Have a good day!", "ko": "도와주셔서 감사합니다. 좋은 하루 되세요!" }
+        {
+          "en": "Excuse me, could you help me?",
+          "ko": "실례합니다, 도와주실 수 있나요?"
+        },
+        {
+          "en": "How do I get to the subway station?",
+          "ko": "지하철역 어떻게 가요?"
+        },
+        {
+          "en": "Is it within walking distance?",
+          "ko": "걸어갈 만한 거리인가요?"
+        },
+        {
+          "en": "Could you write it down for me?",
+          "ko": "여기에 적어주실 수 있어요?"
+        },
+        {
+          "en": "Thanks for your help. Have a good day!",
+          "ko": "도와주셔서 감사합니다. 좋은 하루 되세요!"
+        }
       ],
       "scenario": "런던 거리. 지도 앱이 안 통한다. 행인에게 길을 묻고 답을 들은 뒤 감사 인사까지.",
-      "evening_review": "여행 자주 다니실 때 가장 자주 쓰는 표현. 5개 머릿속에서 흘려보내기."
+      "evening_review": "여행 자주 다니실 때 가장 자주 쓰는 표현. 5개 머릿속에서 흘려보내기.",
+      "morning_podcast": {
+        "title": "BBC 6 Minute English — Asking Directions",
+        "show": "BBC 6 Minute English",
+        "duration": "약 6분",
+        "search_query": "asking directions english travel",
+        "apple_search": "https://podcasts.apple.com/search?term=asking+directions+english+travel",
+        "spotify_search": "https://open.spotify.com/search/asking%20directions%20english%20travel",
+        "rss": "https://podcasts.files.bbci.co.uk/p02pc9tn.rss",
+        "note": "BBC 6 Minute English 시리즈에서 주제 키워드로 검색해서 가장 가까운 에피소드 청취. 매주 화요일 새 에피소드 업데이트."
+      },
+      "evening_podcast": {
+        "title": "All Ears English / The English We Speak — Asking Directions",
+        "show": "All Ears English (미국) 또는 The English We Speak (BBC, 짧은 표현)",
+        "duration": "약 5~7분",
+        "search_query": "asking directions english travel",
+        "apple_search": "https://podcasts.apple.com/search?term=All+Ears+English+asking+directions+english+travel",
+        "spotify_search": "https://open.spotify.com/search/All%20Ears%20English%20asking%20directions%20english%20travel",
+        "rss_alternatives": [
+          "https://feeds.megaphone.fm/allearsenglish",
+          "https://podcasts.files.bbci.co.uk/p02pc9zn.rss"
+        ],
+        "note": "퇴근 복습용. 같은 주제로 다른 표현·미국식·짧은 표현 학습."
+      }
     },
     {
       "day": 5,
@@ -137,14 +289,52 @@
         "duration": "5분"
       },
       "phrases": [
-        { "en": "Could you take me to JFK Airport, please?", "ko": "JFK 공항으로 가주세요" },
-        { "en": "How long will it take?", "ko": "얼마나 걸려요?" },
-        { "en": "Could you wait here for a moment?", "ko": "잠깐 여기서 기다려 주실 수 있어요?" },
-        { "en": "Could I get a receipt, please?", "ko": "영수증 좀 받을 수 있을까요?" },
-        { "en": "Keep the change.", "ko": "잔돈은 가지세요" }
+        {
+          "en": "Could you take me to JFK Airport, please?",
+          "ko": "JFK 공항으로 가주세요"
+        },
+        {
+          "en": "How long will it take?",
+          "ko": "얼마나 걸려요?"
+        },
+        {
+          "en": "Could you wait here for a moment?",
+          "ko": "잠깐 여기서 기다려 주실 수 있어요?"
+        },
+        {
+          "en": "Could I get a receipt, please?",
+          "ko": "영수증 좀 받을 수 있을까요?"
+        },
+        {
+          "en": "Keep the change.",
+          "ko": "잔돈은 가지세요"
+        }
       ],
       "scenario": "공항에서 호텔까지 우버. 기사에게 행선지·시간·영수증·팁까지.",
-      "evening_review": "1주차 후반. 카페·식당·자기소개·길·택시 5개 누적. 머릿속에서 한 번씩."
+      "evening_review": "1주차 후반. 카페·식당·자기소개·길·택시 5개 누적. 머릿속에서 한 번씩.",
+      "morning_podcast": {
+        "title": "BBC 6 Minute English — Taxi Uber",
+        "show": "BBC 6 Minute English",
+        "duration": "약 6분",
+        "search_query": "taxi english conversation",
+        "apple_search": "https://podcasts.apple.com/search?term=taxi+english+conversation",
+        "spotify_search": "https://open.spotify.com/search/taxi%20english%20conversation",
+        "rss": "https://podcasts.files.bbci.co.uk/p02pc9tn.rss",
+        "note": "BBC 6 Minute English 시리즈에서 주제 키워드로 검색해서 가장 가까운 에피소드 청취. 매주 화요일 새 에피소드 업데이트."
+      },
+      "evening_podcast": {
+        "title": "All Ears English / The English We Speak — Taxi Uber",
+        "show": "All Ears English (미국) 또는 The English We Speak (BBC, 짧은 표현)",
+        "duration": "약 5~7분",
+        "search_query": "taxi english conversation",
+        "apple_search": "https://podcasts.apple.com/search?term=All+Ears+English+taxi+english+conversation",
+        "spotify_search": "https://open.spotify.com/search/All%20Ears%20English%20taxi%20english%20conversation",
+        "rss_alternatives": [
+          "https://feeds.megaphone.fm/allearsenglish",
+          "https://podcasts.files.bbci.co.uk/p02pc9zn.rss"
+        ],
+        "note": "퇴근 복습용. 같은 주제로 다른 표현·미국식·짧은 표현 학습."
+      }
     },
     {
       "day": 6,
@@ -165,14 +355,52 @@
         "duration": "5-7분"
       },
       "phrases": [
-        { "en": "I have a reservation under Kim.", "ko": "Kim으로 예약했습니다" },
-        { "en": "Could I have a room with a view?", "ko": "전망 좋은 방 있나요?" },
-        { "en": "What time is breakfast?", "ko": "조식 몇 시예요?" },
-        { "en": "Is Wi-Fi included?", "ko": "와이파이 포함되어 있나요?" },
-        { "en": "Could you call me a taxi at 7?", "ko": "7시에 택시 좀 불러주실 수 있어요?" }
+        {
+          "en": "I have a reservation under Kim.",
+          "ko": "Kim으로 예약했습니다"
+        },
+        {
+          "en": "Could I have a room with a view?",
+          "ko": "전망 좋은 방 있나요?"
+        },
+        {
+          "en": "What time is breakfast?",
+          "ko": "조식 몇 시예요?"
+        },
+        {
+          "en": "Is Wi-Fi included?",
+          "ko": "와이파이 포함되어 있나요?"
+        },
+        {
+          "en": "Could you call me a taxi at 7?",
+          "ko": "7시에 택시 좀 불러주실 수 있어요?"
+        }
       ],
       "scenario": "도쿄 호텔 체크인 카운터. 위 5문장으로 예약 확인부터 시설 안내까지.",
-      "evening_review": "여행 시 호텔 카운터 시뮬레이션."
+      "evening_review": "여행 시 호텔 카운터 시뮬레이션.",
+      "morning_podcast": {
+        "title": "BBC 6 Minute English — Hotel Check-in",
+        "show": "BBC 6 Minute English",
+        "duration": "약 6분",
+        "search_query": "hotel check in english",
+        "apple_search": "https://podcasts.apple.com/search?term=hotel+check+in+english",
+        "spotify_search": "https://open.spotify.com/search/hotel%20check%20in%20english",
+        "rss": "https://podcasts.files.bbci.co.uk/p02pc9tn.rss",
+        "note": "BBC 6 Minute English 시리즈에서 주제 키워드로 검색해서 가장 가까운 에피소드 청취. 매주 화요일 새 에피소드 업데이트."
+      },
+      "evening_podcast": {
+        "title": "All Ears English / The English We Speak — Hotel Check-in",
+        "show": "All Ears English (미국) 또는 The English We Speak (BBC, 짧은 표현)",
+        "duration": "약 5~7분",
+        "search_query": "hotel check in english",
+        "apple_search": "https://podcasts.apple.com/search?term=All+Ears+English+hotel+check+in+english",
+        "spotify_search": "https://open.spotify.com/search/All%20Ears%20English%20hotel%20check%20in%20english",
+        "rss_alternatives": [
+          "https://feeds.megaphone.fm/allearsenglish",
+          "https://podcasts.files.bbci.co.uk/p02pc9zn.rss"
+        ],
+        "note": "퇴근 복습용. 같은 주제로 다른 표현·미국식·짧은 표현 학습."
+      }
     },
     {
       "day": 7,
@@ -193,10 +421,36 @@
         "duration": "10분"
       },
       "phrases": [
-        { "en": "Day 1~6 표현 30개 누적", "ko": "옵시디언에서 검색해서 한 번씩 흘려보내기" }
+        {
+          "en": "Day 1~6 표현 30개 누적",
+          "ko": "옵시디언에서 검색해서 한 번씩 흘려보내기"
+        }
       ],
       "scenario": "한 주간 6개 시나리오를 머릿속에서 한 번씩 다시 — 카페 → 식당 → 자기소개 → 길 → 택시 → 호텔 순서.",
-      "evening_review": "토요일 휴식 모드. 영상보다 머릿속 정리에 집중."
+      "evening_review": "토요일 휴식 모드. 영상보다 머릿속 정리에 집중.",
+      "morning_podcast": {
+        "title": "BBC 6 Minute English — Weekly Review",
+        "show": "BBC 6 Minute English",
+        "duration": "약 6분",
+        "search_query": "english phrases everyday",
+        "apple_search": "https://podcasts.apple.com/search?term=english+phrases+everyday",
+        "spotify_search": "https://open.spotify.com/search/english%20phrases%20everyday",
+        "rss": "https://podcasts.files.bbci.co.uk/p02pc9tn.rss",
+        "note": "BBC 6 Minute English 시리즈에서 주제 키워드로 검색해서 가장 가까운 에피소드 청취. 매주 화요일 새 에피소드 업데이트."
+      },
+      "evening_podcast": {
+        "title": "All Ears English / The English We Speak — Weekly Review",
+        "show": "All Ears English (미국) 또는 The English We Speak (BBC, 짧은 표현)",
+        "duration": "약 5~7분",
+        "search_query": "english phrases everyday",
+        "apple_search": "https://podcasts.apple.com/search?term=All+Ears+English+english+phrases+everyday",
+        "spotify_search": "https://open.spotify.com/search/All%20Ears%20English%20english%20phrases%20everyday",
+        "rss_alternatives": [
+          "https://feeds.megaphone.fm/allearsenglish",
+          "https://podcasts.files.bbci.co.uk/p02pc9zn.rss"
+        ],
+        "note": "퇴근 복습용. 같은 주제로 다른 표현·미국식·짧은 표현 학습."
+      }
     },
     {
       "day": 8,
@@ -217,14 +471,52 @@
         "duration": "5-6분"
       },
       "phrases": [
-        { "en": "I'm just looking around, thanks.", "ko": "그냥 구경 중이에요, 감사합니다" },
-        { "en": "Do you have this in a medium?", "ko": "이거 미디엄 사이즈 있나요?" },
-        { "en": "Where's the fitting room?", "ko": "탈의실 어디예요?" },
-        { "en": "It's a little tight. Could I try a size up?", "ko": "조금 끼네요. 한 사이즈 큰 거 입어봐도 될까요?" },
-        { "en": "I'll take this one.", "ko": "이걸로 할게요" }
+        {
+          "en": "I'm just looking around, thanks.",
+          "ko": "그냥 구경 중이에요, 감사합니다"
+        },
+        {
+          "en": "Do you have this in a medium?",
+          "ko": "이거 미디엄 사이즈 있나요?"
+        },
+        {
+          "en": "Where's the fitting room?",
+          "ko": "탈의실 어디예요?"
+        },
+        {
+          "en": "It's a little tight. Could I try a size up?",
+          "ko": "조금 끼네요. 한 사이즈 큰 거 입어봐도 될까요?"
+        },
+        {
+          "en": "I'll take this one.",
+          "ko": "이걸로 할게요"
+        }
       ],
       "scenario": "백화점 옷 가게. 점원이 \"Can I help you?\" 묻고 본격 쇼핑 시작.",
-      "evening_review": "옷 사이즈·교환·환불 표현은 여행 시 자주 필요."
+      "evening_review": "옷 사이즈·교환·환불 표현은 여행 시 자주 필요.",
+      "morning_podcast": {
+        "title": "BBC 6 Minute English — Shopping",
+        "show": "BBC 6 Minute English",
+        "duration": "약 6분",
+        "search_query": "shopping clothes english",
+        "apple_search": "https://podcasts.apple.com/search?term=shopping+clothes+english",
+        "spotify_search": "https://open.spotify.com/search/shopping%20clothes%20english",
+        "rss": "https://podcasts.files.bbci.co.uk/p02pc9tn.rss",
+        "note": "BBC 6 Minute English 시리즈에서 주제 키워드로 검색해서 가장 가까운 에피소드 청취. 매주 화요일 새 에피소드 업데이트."
+      },
+      "evening_podcast": {
+        "title": "All Ears English / The English We Speak — Shopping",
+        "show": "All Ears English (미국) 또는 The English We Speak (BBC, 짧은 표현)",
+        "duration": "약 5~7분",
+        "search_query": "shopping clothes english",
+        "apple_search": "https://podcasts.apple.com/search?term=All+Ears+English+shopping+clothes+english",
+        "spotify_search": "https://open.spotify.com/search/All%20Ears%20English%20shopping%20clothes%20english",
+        "rss_alternatives": [
+          "https://feeds.megaphone.fm/allearsenglish",
+          "https://podcasts.files.bbci.co.uk/p02pc9zn.rss"
+        ],
+        "note": "퇴근 복습용. 같은 주제로 다른 표현·미국식·짧은 표현 학습."
+      }
     },
     {
       "day": 9,
@@ -245,14 +537,52 @@
         "duration": "5-7분"
       },
       "phrases": [
-        { "en": "I have a headache. What do you recommend?", "ko": "두통이 있어요. 뭐 추천해주세요?" },
-        { "en": "Do I need a prescription for this?", "ko": "이거 처방전 필요한가요?" },
-        { "en": "How often should I take it?", "ko": "얼마나 자주 복용해야 해요?" },
-        { "en": "Are there any side effects?", "ko": "부작용 있나요?" },
-        { "en": "Can I get something for a sore throat?", "ko": "목 아픈 데 먹을 거 있을까요?" }
+        {
+          "en": "I have a headache. What do you recommend?",
+          "ko": "두통이 있어요. 뭐 추천해주세요?"
+        },
+        {
+          "en": "Do I need a prescription for this?",
+          "ko": "이거 처방전 필요한가요?"
+        },
+        {
+          "en": "How often should I take it?",
+          "ko": "얼마나 자주 복용해야 해요?"
+        },
+        {
+          "en": "Are there any side effects?",
+          "ko": "부작용 있나요?"
+        },
+        {
+          "en": "Can I get something for a sore throat?",
+          "ko": "목 아픈 데 먹을 거 있을까요?"
+        }
       ],
       "scenario": "해외 여행 중 두통·감기. 약국에서 위 5문장으로 약 구하기.",
-      "evening_review": "의사로서 환자에게 영어로 처방·복용법 설명할 때도 활용 가능."
+      "evening_review": "의사로서 환자에게 영어로 처방·복용법 설명할 때도 활용 가능.",
+      "morning_podcast": {
+        "title": "BBC 6 Minute English — Pharmacy",
+        "show": "BBC 6 Minute English",
+        "duration": "약 6분",
+        "search_query": "pharmacy drugstore english",
+        "apple_search": "https://podcasts.apple.com/search?term=pharmacy+drugstore+english",
+        "spotify_search": "https://open.spotify.com/search/pharmacy%20drugstore%20english",
+        "rss": "https://podcasts.files.bbci.co.uk/p02pc9tn.rss",
+        "note": "BBC 6 Minute English 시리즈에서 주제 키워드로 검색해서 가장 가까운 에피소드 청취. 매주 화요일 새 에피소드 업데이트."
+      },
+      "evening_podcast": {
+        "title": "All Ears English / The English We Speak — Pharmacy",
+        "show": "All Ears English (미국) 또는 The English We Speak (BBC, 짧은 표현)",
+        "duration": "약 5~7분",
+        "search_query": "pharmacy drugstore english",
+        "apple_search": "https://podcasts.apple.com/search?term=All+Ears+English+pharmacy+drugstore+english",
+        "spotify_search": "https://open.spotify.com/search/All%20Ears%20English%20pharmacy%20drugstore%20english",
+        "rss_alternatives": [
+          "https://feeds.megaphone.fm/allearsenglish",
+          "https://podcasts.files.bbci.co.uk/p02pc9zn.rss"
+        ],
+        "note": "퇴근 복습용. 같은 주제로 다른 표현·미국식·짧은 표현 학습."
+      }
     },
     {
       "day": 10,
@@ -273,14 +603,52 @@
         "duration": "5분"
       },
       "phrases": [
-        { "en": "I'm here for a conference.", "ko": "학회 참석차 왔어요" },
-        { "en": "I'll be staying for 5 days.", "ko": "5일 머물 예정입니다" },
-        { "en": "I'm staying at the Hilton in Manhattan.", "ko": "맨해튼 힐튼에 묵을 거예요" },
-        { "en": "This is my first time visiting.", "ko": "이번이 첫 방문이에요" },
-        { "en": "I have nothing to declare.", "ko": "신고할 것 없습니다" }
+        {
+          "en": "I'm here for a conference.",
+          "ko": "학회 참석차 왔어요"
+        },
+        {
+          "en": "I'll be staying for 5 days.",
+          "ko": "5일 머물 예정입니다"
+        },
+        {
+          "en": "I'm staying at the Hilton in Manhattan.",
+          "ko": "맨해튼 힐튼에 묵을 거예요"
+        },
+        {
+          "en": "This is my first time visiting.",
+          "ko": "이번이 첫 방문이에요"
+        },
+        {
+          "en": "I have nothing to declare.",
+          "ko": "신고할 것 없습니다"
+        }
       ],
       "scenario": "JFK 공항 입국심사. 심사관 \"Purpose of visit?\" 위 5문장으로 답변.",
-      "evening_review": "다음 학회(CIRSE Copenhagen 9월) 출발 시 그대로 사용."
+      "evening_review": "다음 학회(CIRSE Copenhagen 9월) 출발 시 그대로 사용.",
+      "morning_podcast": {
+        "title": "BBC 6 Minute English — Airport Immigration",
+        "show": "BBC 6 Minute English",
+        "duration": "약 6분",
+        "search_query": "airport immigration english",
+        "apple_search": "https://podcasts.apple.com/search?term=airport+immigration+english",
+        "spotify_search": "https://open.spotify.com/search/airport%20immigration%20english",
+        "rss": "https://podcasts.files.bbci.co.uk/p02pc9tn.rss",
+        "note": "BBC 6 Minute English 시리즈에서 주제 키워드로 검색해서 가장 가까운 에피소드 청취. 매주 화요일 새 에피소드 업데이트."
+      },
+      "evening_podcast": {
+        "title": "All Ears English / The English We Speak — Airport Immigration",
+        "show": "All Ears English (미국) 또는 The English We Speak (BBC, 짧은 표현)",
+        "duration": "약 5~7분",
+        "search_query": "airport immigration english",
+        "apple_search": "https://podcasts.apple.com/search?term=All+Ears+English+airport+immigration+english",
+        "spotify_search": "https://open.spotify.com/search/All%20Ears%20English%20airport%20immigration%20english",
+        "rss_alternatives": [
+          "https://feeds.megaphone.fm/allearsenglish",
+          "https://podcasts.files.bbci.co.uk/p02pc9zn.rss"
+        ],
+        "note": "퇴근 복습용. 같은 주제로 다른 표현·미국식·짧은 표현 학습."
+      }
     },
     {
       "day": 11,
@@ -301,14 +669,52 @@
         "duration": "5분"
       },
       "phrases": [
-        { "en": "I'd like to exchange Korean won to dollars.", "ko": "원화를 달러로 환전하고 싶어요" },
-        { "en": "What's today's rate?", "ko": "오늘 환율이 어떻게 돼요?" },
-        { "en": "Could I have small bills?", "ko": "작은 단위로 받을 수 있어요?" },
-        { "en": "Is there a fee for this transaction?", "ko": "수수료 있나요?" },
-        { "en": "Where's the nearest ATM?", "ko": "가장 가까운 ATM 어디예요?" }
+        {
+          "en": "I'd like to exchange Korean won to dollars.",
+          "ko": "원화를 달러로 환전하고 싶어요"
+        },
+        {
+          "en": "What's today's rate?",
+          "ko": "오늘 환율이 어떻게 돼요?"
+        },
+        {
+          "en": "Could I have small bills?",
+          "ko": "작은 단위로 받을 수 있어요?"
+        },
+        {
+          "en": "Is there a fee for this transaction?",
+          "ko": "수수료 있나요?"
+        },
+        {
+          "en": "Where's the nearest ATM?",
+          "ko": "가장 가까운 ATM 어디예요?"
+        }
       ],
       "scenario": "공항 환전소 또는 호텔 은행. 환율 묻고 환전 + 작은 단위 요청.",
-      "evening_review": "여행 첫날 가장 먼저 쓰는 표현 중 하나."
+      "evening_review": "여행 첫날 가장 먼저 쓰는 표현 중 하나.",
+      "morning_podcast": {
+        "title": "BBC 6 Minute English — Banking Currency",
+        "show": "BBC 6 Minute English",
+        "duration": "약 6분",
+        "search_query": "bank currency exchange english",
+        "apple_search": "https://podcasts.apple.com/search?term=bank+currency+exchange+english",
+        "spotify_search": "https://open.spotify.com/search/bank%20currency%20exchange%20english",
+        "rss": "https://podcasts.files.bbci.co.uk/p02pc9tn.rss",
+        "note": "BBC 6 Minute English 시리즈에서 주제 키워드로 검색해서 가장 가까운 에피소드 청취. 매주 화요일 새 에피소드 업데이트."
+      },
+      "evening_podcast": {
+        "title": "All Ears English / The English We Speak — Banking Currency",
+        "show": "All Ears English (미국) 또는 The English We Speak (BBC, 짧은 표현)",
+        "duration": "약 5~7분",
+        "search_query": "bank currency exchange english",
+        "apple_search": "https://podcasts.apple.com/search?term=All+Ears+English+bank+currency+exchange+english",
+        "spotify_search": "https://open.spotify.com/search/All%20Ears%20English%20bank%20currency%20exchange%20english",
+        "rss_alternatives": [
+          "https://feeds.megaphone.fm/allearsenglish",
+          "https://podcasts.files.bbci.co.uk/p02pc9zn.rss"
+        ],
+        "note": "퇴근 복습용. 같은 주제로 다른 표현·미국식·짧은 표현 학습."
+      }
     },
     {
       "day": 12,
@@ -329,14 +735,52 @@
         "duration": "6분"
       },
       "phrases": [
-        { "en": "Beautiful weather today, isn't it?", "ko": "오늘 날씨 좋네요?" },
-        { "en": "Did you have a good weekend?", "ko": "주말 잘 보내셨어요?" },
-        { "en": "What did you get up to?", "ko": "뭐 하셨어요?" },
-        { "en": "Same here. Just relaxed.", "ko": "저도요. 그냥 쉬었어요" },
-        { "en": "How's your week going so far?", "ko": "이번 주 어떻게 지내세요?" }
+        {
+          "en": "Beautiful weather today, isn't it?",
+          "ko": "오늘 날씨 좋네요?"
+        },
+        {
+          "en": "Did you have a good weekend?",
+          "ko": "주말 잘 보내셨어요?"
+        },
+        {
+          "en": "What did you get up to?",
+          "ko": "뭐 하셨어요?"
+        },
+        {
+          "en": "Same here. Just relaxed.",
+          "ko": "저도요. 그냥 쉬었어요"
+        },
+        {
+          "en": "How's your week going so far?",
+          "ko": "이번 주 어떻게 지내세요?"
+        }
       ],
       "scenario": "엘리베이터·복도에서 외국 동료 만남. 위 5문장으로 어색한 침묵 깨기.",
-      "evening_review": "스몰토크는 학회·해외 출장에서 가장 많이 쓰는 영역."
+      "evening_review": "스몰토크는 학회·해외 출장에서 가장 많이 쓰는 영역.",
+      "morning_podcast": {
+        "title": "BBC 6 Minute English — Small Talk Weather",
+        "show": "BBC 6 Minute English",
+        "duration": "약 6분",
+        "search_query": "small talk weather english",
+        "apple_search": "https://podcasts.apple.com/search?term=small+talk+weather+english",
+        "spotify_search": "https://open.spotify.com/search/small%20talk%20weather%20english",
+        "rss": "https://podcasts.files.bbci.co.uk/p02pc9tn.rss",
+        "note": "BBC 6 Minute English 시리즈에서 주제 키워드로 검색해서 가장 가까운 에피소드 청취. 매주 화요일 새 에피소드 업데이트."
+      },
+      "evening_podcast": {
+        "title": "All Ears English / The English We Speak — Small Talk Weather",
+        "show": "All Ears English (미국) 또는 The English We Speak (BBC, 짧은 표현)",
+        "duration": "약 5~7분",
+        "search_query": "small talk weather english",
+        "apple_search": "https://podcasts.apple.com/search?term=All+Ears+English+small+talk+weather+english",
+        "spotify_search": "https://open.spotify.com/search/All%20Ears%20English%20small%20talk%20weather%20english",
+        "rss_alternatives": [
+          "https://feeds.megaphone.fm/allearsenglish",
+          "https://podcasts.files.bbci.co.uk/p02pc9zn.rss"
+        ],
+        "note": "퇴근 복습용. 같은 주제로 다른 표현·미국식·짧은 표현 학습."
+      }
     },
     {
       "day": 13,
@@ -357,14 +801,52 @@
         "duration": "5-7분"
       },
       "phrases": [
-        { "en": "I'm really into golf these days.", "ko": "요즘 골프에 빠져 있어요" },
-        { "en": "What do you do in your free time?", "ko": "여가 시간에 뭐 하세요?" },
-        { "en": "I enjoy watching K-League games.", "ko": "K리그 보는 거 좋아해요" },
-        { "en": "Have you ever tried Korean food?", "ko": "한국 음식 드셔보신 적 있어요?" },
-        { "en": "It's something I've been trying to get into.", "ko": "관심 가지려고 노력 중인 분야예요" }
+        {
+          "en": "I'm really into golf these days.",
+          "ko": "요즘 골프에 빠져 있어요"
+        },
+        {
+          "en": "What do you do in your free time?",
+          "ko": "여가 시간에 뭐 하세요?"
+        },
+        {
+          "en": "I enjoy watching K-League games.",
+          "ko": "K리그 보는 거 좋아해요"
+        },
+        {
+          "en": "Have you ever tried Korean food?",
+          "ko": "한국 음식 드셔보신 적 있어요?"
+        },
+        {
+          "en": "It's something I've been trying to get into.",
+          "ko": "관심 가지려고 노력 중인 분야예요"
+        }
       ],
       "scenario": "학회 저녁 식사. 옆자리 외국 의사와 취미·문화 이야기로 친해지기.",
-      "evening_review": "본인 취미(골프·달리기·교회) 영어로 자연스럽게 흘려보내기."
+      "evening_review": "본인 취미(골프·달리기·교회) 영어로 자연스럽게 흘려보내기.",
+      "morning_podcast": {
+        "title": "BBC 6 Minute English — Hobbies Interests",
+        "show": "BBC 6 Minute English",
+        "duration": "약 6분",
+        "search_query": "hobbies interests english conversation",
+        "apple_search": "https://podcasts.apple.com/search?term=hobbies+interests+english+conversation",
+        "spotify_search": "https://open.spotify.com/search/hobbies%20interests%20english%20conversation",
+        "rss": "https://podcasts.files.bbci.co.uk/p02pc9tn.rss",
+        "note": "BBC 6 Minute English 시리즈에서 주제 키워드로 검색해서 가장 가까운 에피소드 청취. 매주 화요일 새 에피소드 업데이트."
+      },
+      "evening_podcast": {
+        "title": "All Ears English / The English We Speak — Hobbies Interests",
+        "show": "All Ears English (미국) 또는 The English We Speak (BBC, 짧은 표현)",
+        "duration": "약 5~7분",
+        "search_query": "hobbies interests english conversation",
+        "apple_search": "https://podcasts.apple.com/search?term=All+Ears+English+hobbies+interests+english+conversation",
+        "spotify_search": "https://open.spotify.com/search/All%20Ears%20English%20hobbies%20interests%20english%20conversation",
+        "rss_alternatives": [
+          "https://feeds.megaphone.fm/allearsenglish",
+          "https://podcasts.files.bbci.co.uk/p02pc9zn.rss"
+        ],
+        "note": "퇴근 복습용. 같은 주제로 다른 표현·미국식·짧은 표현 학습."
+      }
     },
     {
       "day": 14,
@@ -385,10 +867,36 @@
         "duration": "15분"
       },
       "phrases": [
-        { "en": "1주차+2주차 누적 65개 표현", "ko": "옵시디언 검색으로 한 번씩 흘려보내기" }
+        {
+          "en": "1주차+2주차 누적 65개 표현",
+          "ko": "옵시디언 검색으로 한 번씩 흘려보내기"
+        }
       ],
       "scenario": "한 주간 시나리오 6개 머릿속에서 다시 — 쇼핑 → 약국 → 공항 → 환전 → 스몰토크 → 취미.",
-      "evening_review": "토요일 휴식. 누적된 표현 중 잘 안 써진 것 5개만 다시 본다."
+      "evening_review": "토요일 휴식. 누적된 표현 중 잘 안 써진 것 5개만 다시 본다.",
+      "morning_podcast": {
+        "title": "BBC 6 Minute English — Weekly Review",
+        "show": "BBC 6 Minute English",
+        "duration": "약 6분",
+        "search_query": "common english phrases daily",
+        "apple_search": "https://podcasts.apple.com/search?term=common+english+phrases+daily",
+        "spotify_search": "https://open.spotify.com/search/common%20english%20phrases%20daily",
+        "rss": "https://podcasts.files.bbci.co.uk/p02pc9tn.rss",
+        "note": "BBC 6 Minute English 시리즈에서 주제 키워드로 검색해서 가장 가까운 에피소드 청취. 매주 화요일 새 에피소드 업데이트."
+      },
+      "evening_podcast": {
+        "title": "All Ears English / The English We Speak — Weekly Review",
+        "show": "All Ears English (미국) 또는 The English We Speak (BBC, 짧은 표현)",
+        "duration": "약 5~7분",
+        "search_query": "common english phrases daily",
+        "apple_search": "https://podcasts.apple.com/search?term=All+Ears+English+common+english+phrases+daily",
+        "spotify_search": "https://open.spotify.com/search/All%20Ears%20English%20common%20english%20phrases%20daily",
+        "rss_alternatives": [
+          "https://feeds.megaphone.fm/allearsenglish",
+          "https://podcasts.files.bbci.co.uk/p02pc9zn.rss"
+        ],
+        "note": "퇴근 복습용. 같은 주제로 다른 표현·미국식·짧은 표현 학습."
+      }
     },
     {
       "day": 15,
@@ -409,14 +917,52 @@
         "duration": "5분"
       },
       "phrases": [
-        { "en": "I really enjoyed the talk yesterday.", "ko": "어제 발표 정말 좋았어요" },
-        { "en": "I'm not a big fan of crowded places.", "ko": "복잡한 곳은 별로 안 좋아해요" },
-        { "en": "That sounds amazing!", "ko": "와 멋진데요!" },
-        { "en": "I'm a bit disappointed, to be honest.", "ko": "솔직히 좀 실망스러워요" },
-        { "en": "I'm thrilled to be here.", "ko": "여기 와서 정말 기뻐요" }
+        {
+          "en": "I really enjoyed the talk yesterday.",
+          "ko": "어제 발표 정말 좋았어요"
+        },
+        {
+          "en": "I'm not a big fan of crowded places.",
+          "ko": "복잡한 곳은 별로 안 좋아해요"
+        },
+        {
+          "en": "That sounds amazing!",
+          "ko": "와 멋진데요!"
+        },
+        {
+          "en": "I'm a bit disappointed, to be honest.",
+          "ko": "솔직히 좀 실망스러워요"
+        },
+        {
+          "en": "I'm thrilled to be here.",
+          "ko": "여기 와서 정말 기뻐요"
+        }
       ],
       "scenario": "학회 발표 후 동료에게 의견 전하기. 솔직한 감정을 정중하게 표현.",
-      "evening_review": "감정 표현은 영어 대화 깊이를 좌우. 머릿속에서 5번 반복."
+      "evening_review": "감정 표현은 영어 대화 깊이를 좌우. 머릿속에서 5번 반복.",
+      "morning_podcast": {
+        "title": "BBC 6 Minute English — Expressing Feelings",
+        "show": "BBC 6 Minute English",
+        "duration": "약 6분",
+        "search_query": "expressing feelings english",
+        "apple_search": "https://podcasts.apple.com/search?term=expressing+feelings+english",
+        "spotify_search": "https://open.spotify.com/search/expressing%20feelings%20english",
+        "rss": "https://podcasts.files.bbci.co.uk/p02pc9tn.rss",
+        "note": "BBC 6 Minute English 시리즈에서 주제 키워드로 검색해서 가장 가까운 에피소드 청취. 매주 화요일 새 에피소드 업데이트."
+      },
+      "evening_podcast": {
+        "title": "All Ears English / The English We Speak — Expressing Feelings",
+        "show": "All Ears English (미국) 또는 The English We Speak (BBC, 짧은 표현)",
+        "duration": "약 5~7분",
+        "search_query": "expressing feelings english",
+        "apple_search": "https://podcasts.apple.com/search?term=All+Ears+English+expressing+feelings+english",
+        "spotify_search": "https://open.spotify.com/search/All%20Ears%20English%20expressing%20feelings%20english",
+        "rss_alternatives": [
+          "https://feeds.megaphone.fm/allearsenglish",
+          "https://podcasts.files.bbci.co.uk/p02pc9zn.rss"
+        ],
+        "note": "퇴근 복습용. 같은 주제로 다른 표현·미국식·짧은 표현 학습."
+      }
     },
     {
       "day": 16,
@@ -437,14 +983,52 @@
         "duration": "5분"
       },
       "phrases": [
-        { "en": "In my opinion, ...", "ko": "제 생각엔..." },
-        { "en": "I think the data shows ...", "ko": "데이터를 보면..." },
-        { "en": "From my experience, ...", "ko": "제 경험상..." },
-        { "en": "It depends on the situation.", "ko": "상황에 따라 달라요" },
-        { "en": "I'd argue that ...", "ko": "저는 이렇게 주장하고 싶어요..." }
+        {
+          "en": "In my opinion, ...",
+          "ko": "제 생각엔..."
+        },
+        {
+          "en": "I think the data shows ...",
+          "ko": "데이터를 보면..."
+        },
+        {
+          "en": "From my experience, ...",
+          "ko": "제 경험상..."
+        },
+        {
+          "en": "It depends on the situation.",
+          "ko": "상황에 따라 달라요"
+        },
+        {
+          "en": "I'd argue that ...",
+          "ko": "저는 이렇게 주장하고 싶어요..."
+        }
       ],
       "scenario": "Q&A 세션. 본인 연구 의견 또는 다른 발표에 코멘트 — 5문장으로 정중하게 의견 표명.",
-      "evening_review": "학회 Q&A에서 자주 쓰는 phrasing. 머릿속에서 본인 연구 주제로 시뮬레이션."
+      "evening_review": "학회 Q&A에서 자주 쓰는 phrasing. 머릿속에서 본인 연구 주제로 시뮬레이션.",
+      "morning_podcast": {
+        "title": "BBC 6 Minute English — Giving Opinions",
+        "show": "BBC 6 Minute English",
+        "duration": "약 6분",
+        "search_query": "giving opinions english",
+        "apple_search": "https://podcasts.apple.com/search?term=giving+opinions+english",
+        "spotify_search": "https://open.spotify.com/search/giving%20opinions%20english",
+        "rss": "https://podcasts.files.bbci.co.uk/p02pc9tn.rss",
+        "note": "BBC 6 Minute English 시리즈에서 주제 키워드로 검색해서 가장 가까운 에피소드 청취. 매주 화요일 새 에피소드 업데이트."
+      },
+      "evening_podcast": {
+        "title": "All Ears English / The English We Speak — Giving Opinions",
+        "show": "All Ears English (미국) 또는 The English We Speak (BBC, 짧은 표현)",
+        "duration": "약 5~7분",
+        "search_query": "giving opinions english",
+        "apple_search": "https://podcasts.apple.com/search?term=All+Ears+English+giving+opinions+english",
+        "spotify_search": "https://open.spotify.com/search/All%20Ears%20English%20giving%20opinions%20english",
+        "rss_alternatives": [
+          "https://feeds.megaphone.fm/allearsenglish",
+          "https://podcasts.files.bbci.co.uk/p02pc9zn.rss"
+        ],
+        "note": "퇴근 복습용. 같은 주제로 다른 표현·미국식·짧은 표현 학습."
+      }
     },
     {
       "day": 17,
@@ -465,14 +1049,52 @@
         "duration": "5-6분"
       },
       "phrases": [
-        { "en": "Absolutely. I couldn't agree more.", "ko": "완전 동의해요" },
-        { "en": "That's a good point, but ...", "ko": "좋은 지적이에요, 다만..." },
-        { "en": "I see what you mean, but I think ...", "ko": "이해는 가는데, 저는..." },
-        { "en": "I respectfully disagree.", "ko": "정중히 반대 의견을 말씀드릴게요" },
-        { "en": "We have different views on this.", "ko": "이 부분에 대해선 의견이 다르네요" }
+        {
+          "en": "Absolutely. I couldn't agree more.",
+          "ko": "완전 동의해요"
+        },
+        {
+          "en": "That's a good point, but ...",
+          "ko": "좋은 지적이에요, 다만..."
+        },
+        {
+          "en": "I see what you mean, but I think ...",
+          "ko": "이해는 가는데, 저는..."
+        },
+        {
+          "en": "I respectfully disagree.",
+          "ko": "정중히 반대 의견을 말씀드릴게요"
+        },
+        {
+          "en": "We have different views on this.",
+          "ko": "이 부분에 대해선 의견이 다르네요"
+        }
       ],
       "scenario": "동료 발표에 코멘트. 정중하게 반대 의견 + 본인 의견 제시.",
-      "evening_review": "리뷰어 코멘트 응답할 때도 동일한 phrasing 활용 가능."
+      "evening_review": "리뷰어 코멘트 응답할 때도 동일한 phrasing 활용 가능.",
+      "morning_podcast": {
+        "title": "BBC 6 Minute English — Agreeing Disagreeing",
+        "show": "BBC 6 Minute English",
+        "duration": "약 6분",
+        "search_query": "agree disagree polite english",
+        "apple_search": "https://podcasts.apple.com/search?term=agree+disagree+polite+english",
+        "spotify_search": "https://open.spotify.com/search/agree%20disagree%20polite%20english",
+        "rss": "https://podcasts.files.bbci.co.uk/p02pc9tn.rss",
+        "note": "BBC 6 Minute English 시리즈에서 주제 키워드로 검색해서 가장 가까운 에피소드 청취. 매주 화요일 새 에피소드 업데이트."
+      },
+      "evening_podcast": {
+        "title": "All Ears English / The English We Speak — Agreeing Disagreeing",
+        "show": "All Ears English (미국) 또는 The English We Speak (BBC, 짧은 표현)",
+        "duration": "약 5~7분",
+        "search_query": "agree disagree polite english",
+        "apple_search": "https://podcasts.apple.com/search?term=All+Ears+English+agree+disagree+polite+english",
+        "spotify_search": "https://open.spotify.com/search/All%20Ears%20English%20agree%20disagree%20polite%20english",
+        "rss_alternatives": [
+          "https://feeds.megaphone.fm/allearsenglish",
+          "https://podcasts.files.bbci.co.uk/p02pc9zn.rss"
+        ],
+        "note": "퇴근 복습용. 같은 주제로 다른 표현·미국식·짧은 표현 학습."
+      }
     },
     {
       "day": 18,
@@ -493,14 +1115,52 @@
         "duration": "5분"
       },
       "phrases": [
-        { "en": "Could you possibly help me with this?", "ko": "혹시 이거 좀 도와주실 수 있을까요?" },
-        { "en": "Would you mind opening the window?", "ko": "창문 좀 열어주실 수 있을까요?" },
-        { "en": "I was wondering if you could ...", "ko": "혹시 ~해주실 수 있을지..." },
-        { "en": "If it's not too much trouble, ...", "ko": "혹시 부담되지 않으시면..." },
-        { "en": "I'd really appreciate it.", "ko": "정말 감사하겠습니다" }
+        {
+          "en": "Could you possibly help me with this?",
+          "ko": "혹시 이거 좀 도와주실 수 있을까요?"
+        },
+        {
+          "en": "Would you mind opening the window?",
+          "ko": "창문 좀 열어주실 수 있을까요?"
+        },
+        {
+          "en": "I was wondering if you could ...",
+          "ko": "혹시 ~해주실 수 있을지..."
+        },
+        {
+          "en": "If it's not too much trouble, ...",
+          "ko": "혹시 부담되지 않으시면..."
+        },
+        {
+          "en": "I'd really appreciate it.",
+          "ko": "정말 감사하겠습니다"
+        }
       ],
       "scenario": "학회 코디네이터에게 발표 시간 변경 요청 또는 호텔에 추가 베개 부탁.",
-      "evening_review": "정중한 표현은 의사 직업 정체성과 잘 맞음."
+      "evening_review": "정중한 표현은 의사 직업 정체성과 잘 맞음.",
+      "morning_podcast": {
+        "title": "BBC 6 Minute English — Polite Requests",
+        "show": "BBC 6 Minute English",
+        "duration": "약 6분",
+        "search_query": "polite requests english",
+        "apple_search": "https://podcasts.apple.com/search?term=polite+requests+english",
+        "spotify_search": "https://open.spotify.com/search/polite%20requests%20english",
+        "rss": "https://podcasts.files.bbci.co.uk/p02pc9tn.rss",
+        "note": "BBC 6 Minute English 시리즈에서 주제 키워드로 검색해서 가장 가까운 에피소드 청취. 매주 화요일 새 에피소드 업데이트."
+      },
+      "evening_podcast": {
+        "title": "All Ears English / The English We Speak — Polite Requests",
+        "show": "All Ears English (미국) 또는 The English We Speak (BBC, 짧은 표현)",
+        "duration": "약 5~7분",
+        "search_query": "polite requests english",
+        "apple_search": "https://podcasts.apple.com/search?term=All+Ears+English+polite+requests+english",
+        "spotify_search": "https://open.spotify.com/search/All%20Ears%20English%20polite%20requests%20english",
+        "rss_alternatives": [
+          "https://feeds.megaphone.fm/allearsenglish",
+          "https://podcasts.files.bbci.co.uk/p02pc9zn.rss"
+        ],
+        "note": "퇴근 복습용. 같은 주제로 다른 표현·미국식·짧은 표현 학습."
+      }
     },
     {
       "day": 19,
@@ -521,14 +1181,52 @@
         "duration": "5분"
       },
       "phrases": [
-        { "en": "I'm sorry to bother you.", "ko": "방해해서 죄송합니다" },
-        { "en": "Sorry for the late reply.", "ko": "늦게 답해서 죄송합니다" },
-        { "en": "Thank you so much for your help.", "ko": "도와주셔서 정말 감사합니다" },
-        { "en": "I really appreciate your time.", "ko": "시간 내주셔서 감사합니다" },
-        { "en": "It was a pleasure meeting you.", "ko": "만나서 즐거웠습니다" }
+        {
+          "en": "I'm sorry to bother you.",
+          "ko": "방해해서 죄송합니다"
+        },
+        {
+          "en": "Sorry for the late reply.",
+          "ko": "늦게 답해서 죄송합니다"
+        },
+        {
+          "en": "Thank you so much for your help.",
+          "ko": "도와주셔서 정말 감사합니다"
+        },
+        {
+          "en": "I really appreciate your time.",
+          "ko": "시간 내주셔서 감사합니다"
+        },
+        {
+          "en": "It was a pleasure meeting you.",
+          "ko": "만나서 즐거웠습니다"
+        }
       ],
       "scenario": "학회 마지막 날, 도움 준 사람에게 작별 인사 + 감사.",
-      "evening_review": "이메일 시작·끝에 그대로 활용 가능."
+      "evening_review": "이메일 시작·끝에 그대로 활용 가능.",
+      "morning_podcast": {
+        "title": "BBC 6 Minute English — Apologies Thanks",
+        "show": "BBC 6 Minute English",
+        "duration": "약 6분",
+        "search_query": "apologies thanks english",
+        "apple_search": "https://podcasts.apple.com/search?term=apologies+thanks+english",
+        "spotify_search": "https://open.spotify.com/search/apologies%20thanks%20english",
+        "rss": "https://podcasts.files.bbci.co.uk/p02pc9tn.rss",
+        "note": "BBC 6 Minute English 시리즈에서 주제 키워드로 검색해서 가장 가까운 에피소드 청취. 매주 화요일 새 에피소드 업데이트."
+      },
+      "evening_podcast": {
+        "title": "All Ears English / The English We Speak — Apologies Thanks",
+        "show": "All Ears English (미국) 또는 The English We Speak (BBC, 짧은 표현)",
+        "duration": "약 5~7분",
+        "search_query": "apologies thanks english",
+        "apple_search": "https://podcasts.apple.com/search?term=All+Ears+English+apologies+thanks+english",
+        "spotify_search": "https://open.spotify.com/search/All%20Ears%20English%20apologies%20thanks%20english",
+        "rss_alternatives": [
+          "https://feeds.megaphone.fm/allearsenglish",
+          "https://podcasts.files.bbci.co.uk/p02pc9zn.rss"
+        ],
+        "note": "퇴근 복습용. 같은 주제로 다른 표현·미국식·짧은 표현 학습."
+      }
     },
     {
       "day": 20,
@@ -549,14 +1247,52 @@
         "duration": "5분"
       },
       "phrases": [
-        { "en": "Are you free for coffee tomorrow?", "ko": "내일 커피 한잔 어때요?" },
-        { "en": "What time works for you?", "ko": "몇 시가 편하세요?" },
-        { "en": "Let me check my schedule.", "ko": "일정 좀 확인해볼게요" },
-        { "en": "How about Thursday at 3?", "ko": "목요일 3시 어때요?" },
-        { "en": "I'll send you a calendar invite.", "ko": "캘린더 초대 보내드릴게요" }
+        {
+          "en": "Are you free for coffee tomorrow?",
+          "ko": "내일 커피 한잔 어때요?"
+        },
+        {
+          "en": "What time works for you?",
+          "ko": "몇 시가 편하세요?"
+        },
+        {
+          "en": "Let me check my schedule.",
+          "ko": "일정 좀 확인해볼게요"
+        },
+        {
+          "en": "How about Thursday at 3?",
+          "ko": "목요일 3시 어때요?"
+        },
+        {
+          "en": "I'll send you a calendar invite.",
+          "ko": "캘린더 초대 보내드릴게요"
+        }
       ],
       "scenario": "학회에서 만난 외국 의사와 후속 미팅 잡기.",
-      "evening_review": "협업 제안·연구 미팅 약속에 그대로 활용."
+      "evening_review": "협업 제안·연구 미팅 약속에 그대로 활용.",
+      "morning_podcast": {
+        "title": "BBC 6 Minute English — Making Appointments",
+        "show": "BBC 6 Minute English",
+        "duration": "약 6분",
+        "search_query": "making appointments english",
+        "apple_search": "https://podcasts.apple.com/search?term=making+appointments+english",
+        "spotify_search": "https://open.spotify.com/search/making%20appointments%20english",
+        "rss": "https://podcasts.files.bbci.co.uk/p02pc9tn.rss",
+        "note": "BBC 6 Minute English 시리즈에서 주제 키워드로 검색해서 가장 가까운 에피소드 청취. 매주 화요일 새 에피소드 업데이트."
+      },
+      "evening_podcast": {
+        "title": "All Ears English / The English We Speak — Making Appointments",
+        "show": "All Ears English (미국) 또는 The English We Speak (BBC, 짧은 표현)",
+        "duration": "약 5~7분",
+        "search_query": "making appointments english",
+        "apple_search": "https://podcasts.apple.com/search?term=All+Ears+English+making+appointments+english",
+        "spotify_search": "https://open.spotify.com/search/All%20Ears%20English%20making%20appointments%20english",
+        "rss_alternatives": [
+          "https://feeds.megaphone.fm/allearsenglish",
+          "https://podcasts.files.bbci.co.uk/p02pc9zn.rss"
+        ],
+        "note": "퇴근 복습용. 같은 주제로 다른 표현·미국식·짧은 표현 학습."
+      }
     },
     {
       "day": 21,
@@ -577,10 +1313,36 @@
         "duration": "10분"
       },
       "phrases": [
-        { "en": "감정·의견·동의·부탁·사과·약속 6주제 30개", "ko": "옵시디언 검색으로 한 번씩 흘려보내기" }
+        {
+          "en": "감정·의견·동의·부탁·사과·약속 6주제 30개",
+          "ko": "옵시디언 검색으로 한 번씩 흘려보내기"
+        }
       ],
       "scenario": "3주간 사회·관계 영어 정착. 머릿속 시뮬레이션 5회.",
-      "evening_review": "내일부터 의사·학회 시나리오 시작 — 본업 직접 활용."
+      "evening_review": "내일부터 의사·학회 시나리오 시작 — 본업 직접 활용.",
+      "morning_podcast": {
+        "title": "BBC 6 Minute English — Weekly Review",
+        "show": "BBC 6 Minute English",
+        "duration": "약 6분",
+        "search_query": "english conversation review",
+        "apple_search": "https://podcasts.apple.com/search?term=english+conversation+review",
+        "spotify_search": "https://open.spotify.com/search/english%20conversation%20review",
+        "rss": "https://podcasts.files.bbci.co.uk/p02pc9tn.rss",
+        "note": "BBC 6 Minute English 시리즈에서 주제 키워드로 검색해서 가장 가까운 에피소드 청취. 매주 화요일 새 에피소드 업데이트."
+      },
+      "evening_podcast": {
+        "title": "All Ears English / The English We Speak — Weekly Review",
+        "show": "All Ears English (미국) 또는 The English We Speak (BBC, 짧은 표현)",
+        "duration": "약 5~7분",
+        "search_query": "english conversation review",
+        "apple_search": "https://podcasts.apple.com/search?term=All+Ears+English+english+conversation+review",
+        "spotify_search": "https://open.spotify.com/search/All%20Ears%20English%20english%20conversation%20review",
+        "rss_alternatives": [
+          "https://feeds.megaphone.fm/allearsenglish",
+          "https://podcasts.files.bbci.co.uk/p02pc9zn.rss"
+        ],
+        "note": "퇴근 복습용. 같은 주제로 다른 표현·미국식·짧은 표현 학습."
+      }
     },
     {
       "day": 22,
@@ -601,14 +1363,52 @@
         "duration": "6-8분"
       },
       "phrases": [
-        { "en": "I really enjoyed your talk earlier.", "ko": "발표 정말 잘 들었어요" },
-        { "en": "I'm working on a similar topic — Y-90 dosimetry.", "ko": "비슷한 주제 연구 중이에요 — Y-90 dosimetry" },
-        { "en": "Could I ask a quick question about your study?", "ko": "발표 내용 관련 짧은 질문 하나 해도 될까요?" },
-        { "en": "Are you presenting later this week?", "ko": "이번 주 후반에 발표 있으세요?" },
-        { "en": "Here's my card — let's stay in touch.", "ko": "제 명함이에요. 연락해요" }
+        {
+          "en": "I really enjoyed your talk earlier.",
+          "ko": "발표 정말 잘 들었어요"
+        },
+        {
+          "en": "I'm working on a similar topic — Y-90 dosimetry.",
+          "ko": "비슷한 주제 연구 중이에요 — Y-90 dosimetry"
+        },
+        {
+          "en": "Could I ask a quick question about your study?",
+          "ko": "발표 내용 관련 짧은 질문 하나 해도 될까요?"
+        },
+        {
+          "en": "Are you presenting later this week?",
+          "ko": "이번 주 후반에 발표 있으세요?"
+        },
+        {
+          "en": "Here's my card — let's stay in touch.",
+          "ko": "제 명함이에요. 연락해요"
+        }
       ],
       "scenario": "CIRSE 첫째 날 커피 브레이크. 관심 있는 발표자에게 다가가 첫 인사.",
-      "evening_review": "올해 9월 CIRSE/ESVS 가실 때 그대로 사용 가능."
+      "evening_review": "올해 9월 CIRSE/ESVS 가실 때 그대로 사용 가능.",
+      "morning_podcast": {
+        "title": "BBC 6 Minute English — Conference Networking",
+        "show": "BBC 6 Minute English",
+        "duration": "약 6분",
+        "search_query": "conference networking english",
+        "apple_search": "https://podcasts.apple.com/search?term=conference+networking+english",
+        "spotify_search": "https://open.spotify.com/search/conference%20networking%20english",
+        "rss": "https://podcasts.files.bbci.co.uk/p02pc9tn.rss",
+        "note": "BBC 6 Minute English 시리즈에서 주제 키워드로 검색해서 가장 가까운 에피소드 청취. 매주 화요일 새 에피소드 업데이트."
+      },
+      "evening_podcast": {
+        "title": "All Ears English / The English We Speak — Conference Networking",
+        "show": "All Ears English (미국) 또는 The English We Speak (BBC, 짧은 표현)",
+        "duration": "약 5~7분",
+        "search_query": "conference networking english",
+        "apple_search": "https://podcasts.apple.com/search?term=All+Ears+English+conference+networking+english",
+        "spotify_search": "https://open.spotify.com/search/All%20Ears%20English%20conference%20networking%20english",
+        "rss_alternatives": [
+          "https://feeds.megaphone.fm/allearsenglish",
+          "https://podcasts.files.bbci.co.uk/p02pc9zn.rss"
+        ],
+        "note": "퇴근 복습용. 같은 주제로 다른 표현·미국식·짧은 표현 학습."
+      }
     },
     {
       "day": 23,
@@ -629,14 +1429,52 @@
         "duration": "7-10분"
       },
       "phrases": [
-        { "en": "Good morning, everyone. Thank you for being here.", "ko": "안녕하세요. 와주셔서 감사합니다" },
-        { "en": "I'm Yongsang Kim from Catholic University Korea.", "ko": "카톨릭대 김용상입니다" },
-        { "en": "Today I'll be presenting our work on ...", "ko": "오늘 ~에 대한 연구를 발표하겠습니다" },
-        { "en": "The key question we addressed is ...", "ko": "저희가 다룬 핵심 질문은..." },
-        { "en": "Let me walk you through our methodology.", "ko": "방법론부터 설명드릴게요" }
+        {
+          "en": "Good morning, everyone. Thank you for being here.",
+          "ko": "안녕하세요. 와주셔서 감사합니다"
+        },
+        {
+          "en": "I'm Yongsang Kim from Catholic University Korea.",
+          "ko": "카톨릭대 김용상입니다"
+        },
+        {
+          "en": "Today I'll be presenting our work on ...",
+          "ko": "오늘 ~에 대한 연구를 발표하겠습니다"
+        },
+        {
+          "en": "The key question we addressed is ...",
+          "ko": "저희가 다룬 핵심 질문은..."
+        },
+        {
+          "en": "Let me walk you through our methodology.",
+          "ko": "방법론부터 설명드릴게요"
+        }
       ],
       "scenario": "본인 UAE 또는 Y-90 연구 발표 첫 5분. 머릿속에서 시뮬레이션.",
-      "evening_review": "abstract 통과 시 실전. 5문장 머릿속에 깊이 박아두기."
+      "evening_review": "abstract 통과 시 실전. 5문장 머릿속에 깊이 박아두기.",
+      "morning_podcast": {
+        "title": "BBC 6 Minute English — Presentation Intro",
+        "show": "BBC 6 Minute English",
+        "duration": "약 6분",
+        "search_query": "presentation introduction english",
+        "apple_search": "https://podcasts.apple.com/search?term=presentation+introduction+english",
+        "spotify_search": "https://open.spotify.com/search/presentation%20introduction%20english",
+        "rss": "https://podcasts.files.bbci.co.uk/p02pc9tn.rss",
+        "note": "BBC 6 Minute English 시리즈에서 주제 키워드로 검색해서 가장 가까운 에피소드 청취. 매주 화요일 새 에피소드 업데이트."
+      },
+      "evening_podcast": {
+        "title": "All Ears English / The English We Speak — Presentation Intro",
+        "show": "All Ears English (미국) 또는 The English We Speak (BBC, 짧은 표현)",
+        "duration": "약 5~7분",
+        "search_query": "presentation introduction english",
+        "apple_search": "https://podcasts.apple.com/search?term=All+Ears+English+presentation+introduction+english",
+        "spotify_search": "https://open.spotify.com/search/All%20Ears%20English%20presentation%20introduction%20english",
+        "rss_alternatives": [
+          "https://feeds.megaphone.fm/allearsenglish",
+          "https://podcasts.files.bbci.co.uk/p02pc9zn.rss"
+        ],
+        "note": "퇴근 복습용. 같은 주제로 다른 표현·미국식·짧은 표현 학습."
+      }
     },
     {
       "day": 24,
@@ -657,14 +1495,52 @@
         "duration": "5-7분"
       },
       "phrases": [
-        { "en": "That's a great question, thank you.", "ko": "좋은 질문 감사합니다" },
-        { "en": "If I understand correctly, you're asking ...", "ko": "제가 이해하기로는, ~ 질문이신 거죠" },
-        { "en": "We did consider that, but ...", "ko": "저희도 그 부분 고려했는데, 다만..." },
-        { "en": "That's a limitation we acknowledged.", "ko": "그건 저희 한계로 인정한 부분이에요" },
-        { "en": "I don't have the data offhand, but I can follow up.", "ko": "지금 자료가 없어서, 후속으로 답변드릴게요" }
+        {
+          "en": "That's a great question, thank you.",
+          "ko": "좋은 질문 감사합니다"
+        },
+        {
+          "en": "If I understand correctly, you're asking ...",
+          "ko": "제가 이해하기로는, ~ 질문이신 거죠"
+        },
+        {
+          "en": "We did consider that, but ...",
+          "ko": "저희도 그 부분 고려했는데, 다만..."
+        },
+        {
+          "en": "That's a limitation we acknowledged.",
+          "ko": "그건 저희 한계로 인정한 부분이에요"
+        },
+        {
+          "en": "I don't have the data offhand, but I can follow up.",
+          "ko": "지금 자료가 없어서, 후속으로 답변드릴게요"
+        }
       ],
       "scenario": "발표 후 Q&A. 어려운 질문에 정중하고 침착하게 응답.",
-      "evening_review": "EJOGRB 재투고 통과 시 발표 자리에서 사용. 마음속에서 본인 연구로 Q&A 시뮬레이션."
+      "evening_review": "EJOGRB 재투고 통과 시 발표 자리에서 사용. 마음속에서 본인 연구로 Q&A 시뮬레이션.",
+      "morning_podcast": {
+        "title": "BBC 6 Minute English — Q&A Response",
+        "show": "BBC 6 Minute English",
+        "duration": "약 6분",
+        "search_query": "answering questions presentation english",
+        "apple_search": "https://podcasts.apple.com/search?term=answering+questions+presentation+english",
+        "spotify_search": "https://open.spotify.com/search/answering%20questions%20presentation%20english",
+        "rss": "https://podcasts.files.bbci.co.uk/p02pc9tn.rss",
+        "note": "BBC 6 Minute English 시리즈에서 주제 키워드로 검색해서 가장 가까운 에피소드 청취. 매주 화요일 새 에피소드 업데이트."
+      },
+      "evening_podcast": {
+        "title": "All Ears English / The English We Speak — Q&A Response",
+        "show": "All Ears English (미국) 또는 The English We Speak (BBC, 짧은 표현)",
+        "duration": "약 5~7분",
+        "search_query": "answering questions presentation english",
+        "apple_search": "https://podcasts.apple.com/search?term=All+Ears+English+answering+questions+presentation+english",
+        "spotify_search": "https://open.spotify.com/search/All%20Ears%20English%20answering%20questions%20presentation%20english",
+        "rss_alternatives": [
+          "https://feeds.megaphone.fm/allearsenglish",
+          "https://podcasts.files.bbci.co.uk/p02pc9zn.rss"
+        ],
+        "note": "퇴근 복습용. 같은 주제로 다른 표현·미국식·짧은 표현 학습."
+      }
     },
     {
       "day": 25,
@@ -685,14 +1561,52 @@
         "duration": "6분"
       },
       "phrases": [
-        { "en": "Mind if I join you?", "ko": "여기 앉아도 될까요?" },
-        { "en": "How long are you in town for?", "ko": "여기 얼마나 계세요?" },
-        { "en": "Have you been to this restaurant before?", "ko": "이 식당 와보셨어요?" },
-        { "en": "What got you into this field?", "ko": "이 분야는 어떻게 시작하게 되셨어요?" },
-        { "en": "Cheers to a great conference!", "ko": "멋진 학회를 위하여!" }
+        {
+          "en": "Mind if I join you?",
+          "ko": "여기 앉아도 될까요?"
+        },
+        {
+          "en": "How long are you in town for?",
+          "ko": "여기 얼마나 계세요?"
+        },
+        {
+          "en": "Have you been to this restaurant before?",
+          "ko": "이 식당 와보셨어요?"
+        },
+        {
+          "en": "What got you into this field?",
+          "ko": "이 분야는 어떻게 시작하게 되셨어요?"
+        },
+        {
+          "en": "Cheers to a great conference!",
+          "ko": "멋진 학회를 위하여!"
+        }
       ],
       "scenario": "학회 디너. 옆 테이블 외국 의사들과 인사 + 자연스러운 대화.",
-      "evening_review": "본인 학회 9월 출장 시 디너 자리 시뮬레이션."
+      "evening_review": "본인 학회 9월 출장 시 디너 자리 시뮬레이션.",
+      "morning_podcast": {
+        "title": "BBC 6 Minute English — Conference Dinner",
+        "show": "BBC 6 Minute English",
+        "duration": "약 6분",
+        "search_query": "conference dinner english",
+        "apple_search": "https://podcasts.apple.com/search?term=conference+dinner+english",
+        "spotify_search": "https://open.spotify.com/search/conference%20dinner%20english",
+        "rss": "https://podcasts.files.bbci.co.uk/p02pc9tn.rss",
+        "note": "BBC 6 Minute English 시리즈에서 주제 키워드로 검색해서 가장 가까운 에피소드 청취. 매주 화요일 새 에피소드 업데이트."
+      },
+      "evening_podcast": {
+        "title": "All Ears English / The English We Speak — Conference Dinner",
+        "show": "All Ears English (미국) 또는 The English We Speak (BBC, 짧은 표현)",
+        "duration": "약 5~7분",
+        "search_query": "conference dinner english",
+        "apple_search": "https://podcasts.apple.com/search?term=All+Ears+English+conference+dinner+english",
+        "spotify_search": "https://open.spotify.com/search/All%20Ears%20English%20conference%20dinner%20english",
+        "rss_alternatives": [
+          "https://feeds.megaphone.fm/allearsenglish",
+          "https://podcasts.files.bbci.co.uk/p02pc9zn.rss"
+        ],
+        "note": "퇴근 복습용. 같은 주제로 다른 표현·미국식·짧은 표현 학습."
+      }
     },
     {
       "day": 26,
@@ -713,14 +1627,52 @@
         "duration": "5-6분"
       },
       "phrases": [
-        { "en": "Where can I catch the conference shuttle?", "ko": "학회 셔틀 어디서 타나요?" },
-        { "en": "How do I get to the venue from here?", "ko": "여기서 학회장 어떻게 가요?" },
-        { "en": "Is the venue within walking distance?", "ko": "학회장 걸어갈 만해요?" },
-        { "en": "Could I get a wake-up call at 6?", "ko": "6시 모닝콜 부탁드려요" },
-        { "en": "I'd like to extend my stay one more night.", "ko": "하루 더 연장하고 싶어요" }
+        {
+          "en": "Where can I catch the conference shuttle?",
+          "ko": "학회 셔틀 어디서 타나요?"
+        },
+        {
+          "en": "How do I get to the venue from here?",
+          "ko": "여기서 학회장 어떻게 가요?"
+        },
+        {
+          "en": "Is the venue within walking distance?",
+          "ko": "학회장 걸어갈 만해요?"
+        },
+        {
+          "en": "Could I get a wake-up call at 6?",
+          "ko": "6시 모닝콜 부탁드려요"
+        },
+        {
+          "en": "I'd like to extend my stay one more night.",
+          "ko": "하루 더 연장하고 싶어요"
+        }
       ],
       "scenario": "학회 호텔에서 이동·연장. 5문장으로 처리.",
-      "evening_review": "출장 시 자주 발생하는 상황."
+      "evening_review": "출장 시 자주 발생하는 상황.",
+      "morning_podcast": {
+        "title": "BBC 6 Minute English — Travel Transportation",
+        "show": "BBC 6 Minute English",
+        "duration": "약 6분",
+        "search_query": "travel transportation english",
+        "apple_search": "https://podcasts.apple.com/search?term=travel+transportation+english",
+        "spotify_search": "https://open.spotify.com/search/travel%20transportation%20english",
+        "rss": "https://podcasts.files.bbci.co.uk/p02pc9tn.rss",
+        "note": "BBC 6 Minute English 시리즈에서 주제 키워드로 검색해서 가장 가까운 에피소드 청취. 매주 화요일 새 에피소드 업데이트."
+      },
+      "evening_podcast": {
+        "title": "All Ears English / The English We Speak — Travel Transportation",
+        "show": "All Ears English (미국) 또는 The English We Speak (BBC, 짧은 표현)",
+        "duration": "약 5~7분",
+        "search_query": "travel transportation english",
+        "apple_search": "https://podcasts.apple.com/search?term=All+Ears+English+travel+transportation+english",
+        "spotify_search": "https://open.spotify.com/search/All%20Ears%20English%20travel%20transportation%20english",
+        "rss_alternatives": [
+          "https://feeds.megaphone.fm/allearsenglish",
+          "https://podcasts.files.bbci.co.uk/p02pc9zn.rss"
+        ],
+        "note": "퇴근 복습용. 같은 주제로 다른 표현·미국식·짧은 표현 학습."
+      }
     },
     {
       "day": 27,
@@ -741,14 +1693,52 @@
         "duration": "5-8분"
       },
       "phrases": [
-        { "en": "I'm a radiologist working on Y-90 dosimetry for HCC.", "ko": "Y-90 dosimetry 연구하는 영상의학과 의사예요" },
-        { "en": "We're trying to optimize partition model calculations for safer treatment.", "ko": "더 안전한 치료를 위해 partition model 계산 최적화 중입니다" },
-        { "en": "My latest paper looked at sequential UAE for refractory PPH.", "ko": "최근 논문은 난치성 PPH에 대한 순차 UAE 연구예요" },
-        { "en": "I'm always looking for collaborators in IR.", "ko": "IR 분야 협업 파트너 찾고 있어요" },
-        { "en": "Here's how I think we could work together ...", "ko": "이렇게 협업하면 어떨까 싶어요..." }
+        {
+          "en": "I'm a radiologist working on Y-90 dosimetry for HCC.",
+          "ko": "Y-90 dosimetry 연구하는 영상의학과 의사예요"
+        },
+        {
+          "en": "We're trying to optimize partition model calculations for safer treatment.",
+          "ko": "더 안전한 치료를 위해 partition model 계산 최적화 중입니다"
+        },
+        {
+          "en": "My latest paper looked at sequential UAE for refractory PPH.",
+          "ko": "최근 논문은 난치성 PPH에 대한 순차 UAE 연구예요"
+        },
+        {
+          "en": "I'm always looking for collaborators in IR.",
+          "ko": "IR 분야 협업 파트너 찾고 있어요"
+        },
+        {
+          "en": "Here's how I think we could work together ...",
+          "ko": "이렇게 협업하면 어떨까 싶어요..."
+        }
       ],
       "scenario": "학회 엘리베이터에서 우연히 만난 거장 교수에게 1분 안에 본인 소개·연구·관심 모두 전달.",
-      "evening_review": "본인 두 연구(UAE, Y-90)를 영어로 1분 elevator pitch 만들어 머릿속에 박아두기."
+      "evening_review": "본인 두 연구(UAE, Y-90)를 영어로 1분 elevator pitch 만들어 머릿속에 박아두기.",
+      "morning_podcast": {
+        "title": "BBC 6 Minute English — Elevator Pitch",
+        "show": "BBC 6 Minute English",
+        "duration": "약 6분",
+        "search_query": "elevator pitch english research",
+        "apple_search": "https://podcasts.apple.com/search?term=elevator+pitch+english+research",
+        "spotify_search": "https://open.spotify.com/search/elevator%20pitch%20english%20research",
+        "rss": "https://podcasts.files.bbci.co.uk/p02pc9tn.rss",
+        "note": "BBC 6 Minute English 시리즈에서 주제 키워드로 검색해서 가장 가까운 에피소드 청취. 매주 화요일 새 에피소드 업데이트."
+      },
+      "evening_podcast": {
+        "title": "All Ears English / The English We Speak — Elevator Pitch",
+        "show": "All Ears English (미국) 또는 The English We Speak (BBC, 짧은 표현)",
+        "duration": "약 5~7분",
+        "search_query": "elevator pitch english research",
+        "apple_search": "https://podcasts.apple.com/search?term=All+Ears+English+elevator+pitch+english+research",
+        "spotify_search": "https://open.spotify.com/search/All%20Ears%20English%20elevator%20pitch%20english%20research",
+        "rss_alternatives": [
+          "https://feeds.megaphone.fm/allearsenglish",
+          "https://podcasts.files.bbci.co.uk/p02pc9zn.rss"
+        ],
+        "note": "퇴근 복습용. 같은 주제로 다른 표현·미국식·짧은 표현 학습."
+      }
     },
     {
       "day": 28,
@@ -769,14 +1759,52 @@
         "duration": "6분"
       },
       "phrases": [
-        { "en": "Have you ever worked on UAE for PPH?", "ko": "PPH UAE 연구해보신 적 있으세요?" },
-        { "en": "Would you be open to a multi-center collaboration?", "ko": "다기관 협업 가능하세요?" },
-        { "en": "Could you share your protocol?", "ko": "프로토콜 공유해주실 수 있으세요?" },
-        { "en": "Let's set up a video call next week.", "ko": "다음 주 화상 통화 잡아요" },
-        { "en": "I'd love to hear more about your approach.", "ko": "접근법에 대해 더 듣고 싶어요" }
+        {
+          "en": "Have you ever worked on UAE for PPH?",
+          "ko": "PPH UAE 연구해보신 적 있으세요?"
+        },
+        {
+          "en": "Would you be open to a multi-center collaboration?",
+          "ko": "다기관 협업 가능하세요?"
+        },
+        {
+          "en": "Could you share your protocol?",
+          "ko": "프로토콜 공유해주실 수 있으세요?"
+        },
+        {
+          "en": "Let's set up a video call next week.",
+          "ko": "다음 주 화상 통화 잡아요"
+        },
+        {
+          "en": "I'd love to hear more about your approach.",
+          "ko": "접근법에 대해 더 듣고 싶어요"
+        }
       ],
       "scenario": "학회 포스터 세션. 비슷한 주제 연구자에게 협업 제안.",
-      "evening_review": "다음 학회에서 한 명만 데려와도 협업 1건 시작 가능."
+      "evening_review": "다음 학회에서 한 명만 데려와도 협업 1건 시작 가능.",
+      "morning_podcast": {
+        "title": "BBC 6 Minute English — Research Collaboration",
+        "show": "BBC 6 Minute English",
+        "duration": "약 6분",
+        "search_query": "research collaboration english",
+        "apple_search": "https://podcasts.apple.com/search?term=research+collaboration+english",
+        "spotify_search": "https://open.spotify.com/search/research%20collaboration%20english",
+        "rss": "https://podcasts.files.bbci.co.uk/p02pc9tn.rss",
+        "note": "BBC 6 Minute English 시리즈에서 주제 키워드로 검색해서 가장 가까운 에피소드 청취. 매주 화요일 새 에피소드 업데이트."
+      },
+      "evening_podcast": {
+        "title": "All Ears English / The English We Speak — Research Collaboration",
+        "show": "All Ears English (미국) 또는 The English We Speak (BBC, 짧은 표현)",
+        "duration": "약 5~7분",
+        "search_query": "research collaboration english",
+        "apple_search": "https://podcasts.apple.com/search?term=All+Ears+English+research+collaboration+english",
+        "spotify_search": "https://open.spotify.com/search/All%20Ears%20English%20research%20collaboration%20english",
+        "rss_alternatives": [
+          "https://feeds.megaphone.fm/allearsenglish",
+          "https://podcasts.files.bbci.co.uk/p02pc9zn.rss"
+        ],
+        "note": "퇴근 복습용. 같은 주제로 다른 표현·미국식·짧은 표현 학습."
+      }
     },
     {
       "day": 29,
@@ -797,14 +1825,52 @@
         "duration": "6-8분"
       },
       "phrases": [
-        { "en": "What do you usually order here?", "ko": "여기 주로 뭐 드세요?" },
-        { "en": "How's your pregnancy going? (가족 화제 영어로)", "ko": "임신 잘 되어가요?" },
-        { "en": "Korean food has a lot of fermented dishes.", "ko": "한국 음식은 발효 음식이 많아요" },
-        { "en": "Have you tried Korean BBQ?", "ko": "한국식 바베큐 먹어보셨어요?" },
-        { "en": "It's been a long day — but a great one.", "ko": "긴 하루였지만, 좋았어요" }
+        {
+          "en": "What do you usually order here?",
+          "ko": "여기 주로 뭐 드세요?"
+        },
+        {
+          "en": "How's your pregnancy going? (가족 화제 영어로)",
+          "ko": "임신 잘 되어가요?"
+        },
+        {
+          "en": "Korean food has a lot of fermented dishes.",
+          "ko": "한국 음식은 발효 음식이 많아요"
+        },
+        {
+          "en": "Have you tried Korean BBQ?",
+          "ko": "한국식 바베큐 먹어보셨어요?"
+        },
+        {
+          "en": "It's been a long day — but a great one.",
+          "ko": "긴 하루였지만, 좋았어요"
+        }
       ],
       "scenario": "학회 마지막 디너. 다양한 주제로 자연스럽게 대화.",
-      "evening_review": "와이프 임신·한국 음식·하루 소회 등 폭넓게."
+      "evening_review": "와이프 임신·한국 음식·하루 소회 등 폭넓게.",
+      "morning_podcast": {
+        "title": "BBC 6 Minute English — Dinner Conversation",
+        "show": "BBC 6 Minute English",
+        "duration": "약 6분",
+        "search_query": "dinner conversation english",
+        "apple_search": "https://podcasts.apple.com/search?term=dinner+conversation+english",
+        "spotify_search": "https://open.spotify.com/search/dinner%20conversation%20english",
+        "rss": "https://podcasts.files.bbci.co.uk/p02pc9tn.rss",
+        "note": "BBC 6 Minute English 시리즈에서 주제 키워드로 검색해서 가장 가까운 에피소드 청취. 매주 화요일 새 에피소드 업데이트."
+      },
+      "evening_podcast": {
+        "title": "All Ears English / The English We Speak — Dinner Conversation",
+        "show": "All Ears English (미국) 또는 The English We Speak (BBC, 짧은 표현)",
+        "duration": "약 5~7분",
+        "search_query": "dinner conversation english",
+        "apple_search": "https://podcasts.apple.com/search?term=All+Ears+English+dinner+conversation+english",
+        "spotify_search": "https://open.spotify.com/search/All%20Ears%20English%20dinner%20conversation%20english",
+        "rss_alternatives": [
+          "https://feeds.megaphone.fm/allearsenglish",
+          "https://podcasts.files.bbci.co.uk/p02pc9zn.rss"
+        ],
+        "note": "퇴근 복습용. 같은 주제로 다른 표현·미국식·짧은 표현 학습."
+      }
     },
     {
       "day": 30,
@@ -825,14 +1891,52 @@
         "duration": "5-7분"
       },
       "phrases": [
-        { "en": "It was great connecting with you.", "ko": "만나서 좋았어요" },
-        { "en": "Let's stay in touch via email.", "ko": "이메일로 연락 주고받아요" },
-        { "en": "Could I add you on LinkedIn?", "ko": "LinkedIn에서 연결할까요?" },
-        { "en": "I'll send you that paper we discussed.", "ko": "얘기한 논문 보내드릴게요" },
-        { "en": "Safe travels home!", "ko": "조심히 돌아가세요!" }
+        {
+          "en": "It was great connecting with you.",
+          "ko": "만나서 좋았어요"
+        },
+        {
+          "en": "Let's stay in touch via email.",
+          "ko": "이메일로 연락 주고받아요"
+        },
+        {
+          "en": "Could I add you on LinkedIn?",
+          "ko": "LinkedIn에서 연결할까요?"
+        },
+        {
+          "en": "I'll send you that paper we discussed.",
+          "ko": "얘기한 논문 보내드릴게요"
+        },
+        {
+          "en": "Safe travels home!",
+          "ko": "조심히 돌아가세요!"
+        }
       ],
       "scenario": "학회 마지막 날. 만난 사람들에게 연락처 교환 + 후속 약속.",
-      "evening_review": "30일 완주 축하 — 이제 누적 150개 표현이 본인 자산."
+      "evening_review": "30일 완주 축하 — 이제 누적 150개 표현이 본인 자산.",
+      "morning_podcast": {
+        "title": "BBC 6 Minute English — Goodbye Networking",
+        "show": "BBC 6 Minute English",
+        "duration": "약 6분",
+        "search_query": "saying goodbye networking english",
+        "apple_search": "https://podcasts.apple.com/search?term=saying+goodbye+networking+english",
+        "spotify_search": "https://open.spotify.com/search/saying%20goodbye%20networking%20english",
+        "rss": "https://podcasts.files.bbci.co.uk/p02pc9tn.rss",
+        "note": "BBC 6 Minute English 시리즈에서 주제 키워드로 검색해서 가장 가까운 에피소드 청취. 매주 화요일 새 에피소드 업데이트."
+      },
+      "evening_podcast": {
+        "title": "All Ears English / The English We Speak — Goodbye Networking",
+        "show": "All Ears English (미국) 또는 The English We Speak (BBC, 짧은 표현)",
+        "duration": "약 5~7분",
+        "search_query": "saying goodbye networking english",
+        "apple_search": "https://podcasts.apple.com/search?term=All+Ears+English+saying+goodbye+networking+english",
+        "spotify_search": "https://open.spotify.com/search/All%20Ears%20English%20saying%20goodbye%20networking%20english",
+        "rss_alternatives": [
+          "https://feeds.megaphone.fm/allearsenglish",
+          "https://podcasts.files.bbci.co.uk/p02pc9zn.rss"
+        ],
+        "note": "퇴근 복습용. 같은 주제로 다른 표현·미국식·짧은 표현 학습."
+      }
     }
   ]
 }
